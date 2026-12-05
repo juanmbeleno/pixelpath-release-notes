@@ -5,6 +5,13 @@
     "items": [
       {
         "date": "2026-12-05",
+        "version": 9,
+        "en": "Discover now rotates through new activities and personal unlocks. Choose from 12 pixel-art themes, and look for the Pixelpath icon when you add the course to an iPhone Home Screen. Function Fever adds two Python notebooks that unlock dance steps. In Neon Relay, an optional arcade preview, guide a courier through three districts with Python. Neon Relay and The Rectangle Revolution are both searchable. We retested the original 32 missions across all three course languages.",
+        "fr-CA": "Le carrousel Découvrir présente les nouveautés et ce que tu viens de débloquer. Tu peux choisir parmi 12 thèmes en pixel art et retrouver l’icône Pixelpath sur l’écran d’accueil de ton iPhone. La fièvre des fonctions ajoute deux carnets Python qui débloquent des pas de danse. Dans Relais néon, un aperçu d’arcade facultatif, tu guides un coursier dans trois quartiers avec Python. Tu peux retrouver Relais néon et La révolution des rectangles dans la recherche. Nous avons revérifié les 32 missions d’origine dans les trois langues du cours.",
+        "es": "El carrusel Descubre muestra actividades nuevas y lo que acabas de desbloquear. Puedes elegir entre 12 temas de pixel art y ver el icono de Pixelpath al añadir el curso a la pantalla de inicio de tu iPhone. Fiebre de funciones incorpora dos cuadernos de Python que desbloquean pasos de baile. En Relevo de neón, un avance opcional, guías con Python a un mensajero por tres barrios. Relevo de neón y La revolución de los rectángulos aparecen en la búsqueda. Volvimos a comprobar las 32 misiones originales en los tres idiomas del curso."
+      },
+      {
+        "date": "2026-12-05",
         "version": 8,
         "en": "We added two ways to start again: restore one Python cell or restart the activity. Both ask before clearing work. Restarts keep earned credit and private comments. Each notebook, daily challenge and rectangle preview now has a private conversation with the course reviewer. We also marked the editable Boolean values in the robot-load starter and added this weekly archive to Pixelpath.",
         "fr-CA": "On peut maintenant rétablir le code de départ d’une cellule Python ou recommencer une activité. Une confirmation précède l’effacement du travail. Les réussites et les commentaires privés sont conservés. Chaque carnet, défi du jour et aperçu sur les rectangles permet de poser une question en privé à l’équipe du cours. Des commentaires indiquent les valeurs booléennes à modifier dans l’exercice du robot. Ces notes hebdomadaires sont accessibles dans Pixelpath.",
