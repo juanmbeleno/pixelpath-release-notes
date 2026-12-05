@@ -4,6 +4,13 @@
     "through": "2026-12-06",
     "items": [
       {
+        "date": "2026-12-05",
+        "version": 8,
+        "en": "We added two ways to start again: restore one Python cell or restart the activity. Both ask before clearing work. Restarts keep earned credit and private comments. Each notebook, daily challenge and rectangle preview now has a private conversation with the course reviewer. We also marked the editable Boolean values in the robot-load starter and added this weekly archive to Pixelpath.",
+        "fr-CA": "On peut maintenant rétablir le code de départ d’une cellule Python ou recommencer une activité. Une confirmation précède l’effacement du travail. Les réussites et les commentaires privés sont conservés. Chaque carnet, défi du jour et aperçu sur les rectangles permet de poser une question en privé à l’équipe du cours. Des commentaires indiquent les valeurs booléennes à modifier dans l’exercice du robot. Ces notes hebdomadaires sont accessibles dans Pixelpath.",
+        "es": "Ahora se puede restaurar una celda de Python o reiniciar toda la actividad. Ambas opciones piden confirmación. Al reiniciar se conservan los logros y los comentarios privados. Cada cuaderno, reto diario y avance de los rectángulos tiene un espacio privado para conversar con quien revisa el curso. También señalamos los valores booleanos que se pueden cambiar en el ejercicio del robot y añadimos estas notas semanales a Pixelpath."
+      },
+      {
         "date": "2026-12-04",
         "version": 7,
         "en": "The guided tower exercise now names the line to edit and the value to keep. Its hint traces how Python compares the height with the minimum and stores the result.",
