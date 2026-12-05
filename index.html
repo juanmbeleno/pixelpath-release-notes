@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Pixelpath · Weekly release notes</title>
+<style>
+:root{color-scheme:dark;background:#11131b;color:#f0f0f5;font:17px/1.55 system-ui,sans-serif}*{box-sizing:border-box}body{margin:0}main{max-width:49rem;margin:auto;padding:clamp(1.2rem,5vw,3rem)}header,article{border-bottom:1px solid #343747;padding:1.4rem 0}header{display:flex;align-items:center;gap:1rem;justify-content:space-between;flex-wrap:wrap}h1{font-size:clamp(2rem,7vw,3.5rem);line-height:1.05;letter-spacing:-.04em;margin:.8rem 0}h2{font-size:1.35rem}header a{color:#b9f677;font-weight:700;text-decoration:none}select{padding:.5rem;font:inherit;color:inherit;background:#242734;border-radius:.4rem}li{margin-bottom:1.4rem}small{color:#c4bcdf}p{margin:.25rem 0}a{color:#c9baff}
+</style>
+<main>
+<header><a href="https://pixelpath-python-studio.juan-m-beleno.chatgpt.site/">Pixelpath · Python Studio</a><select id="lang" aria-label="Language / Langue / Idioma"><option value="en">English</option><option value="fr-CA">Français (Québec)</option><option value="es">Español</option></select></header>
+<h1 id="title">Weekly release notes</h1><div id="weeks"></div><p><a id="public" href="https://juanmbeleno.github.io/pixelpath-release-notes/">Share the public notes</a></p>
+</main>
+<script type="module">
+const archive=new URL('https://juanmbeleno.github.io/pixelpath-release-notes/');
+const fallback=[{"week":"2026-11-30","through":"2026-12-06","items":[{"date":"2026-12-04","version":7,"en":"The guided tower exercise now names the line to edit and the value to keep. Its hint traces how Python compares the height with the minimum and stores the result.","fr-CA":"L’exercice guidé sur la tour précise quelle ligne modifier et quelle valeur conserver. L’indice montre comment Python compare la hauteur au minimum, puis enregistre le résultat.","es":"La práctica guiada de la torre indica qué línea editar y qué valor conservar. La pista muestra cómo Python compara la altura con el mínimo y guarda el resultado."},{"date":"2026-12-01","version":6,"en":"We built The Rectangle Revolution, an interactive preview of area under a curve. The graph and estimate update together as the rectangle count changes. The preview is available from the dashboard and search in all three course languages.","fr-CA":"Nous avons créé La révolution des rectangles, un aperçu interactif de l’aire sous une courbe. Le graphique et l’estimation se mettent à jour ensemble quand le nombre de rectangles change. L’activité est accessible par le tableau de bord et la recherche dans les trois langues du cours.","es":"Creamos La revolución de los rectángulos, un avance interactivo sobre el área bajo una curva. La gráfica y la estimación cambian juntas al ajustar la cantidad de rectángulos. La actividad se encuentra en el inicio y en la búsqueda en los tres idiomas del curso."}]}];
+const labels={en:['Weekly release notes','Share the public notes'], 'fr-CA':['Notes de version hebdomadaires','Partager les notes publiques'], es:['Notas de versión semanales','Compartir las notas públicas']};
+const select=document.querySelector('#lang'), publicLink=document.querySelector('#public');
+const requested=new URL(location.href).searchParams.get('lang')||navigator.language;
+select.value=requested.startsWith('fr')?'fr-CA':requested.startsWith('es')?'es':'en';
+let weeks=fallback;
+function render(){
+  const lang=select.value;
+  document.documentElement.lang=lang;
+  document.title='Pixelpath · '+labels[lang][0];document.querySelector('#title').textContent=labels[lang][0];
+  publicLink.textContent=labels[lang][1];publicLink.href=archive+'?lang='+lang;
+  publicLink.hidden=location.origin===archive.origin;
+  const fmt=new Intl.DateTimeFormat(lang,{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
+  const date=key=>new Date(key+'T12:00:00Z');
+  const entries=weeks.map(week=>{
+    const article=document.createElement('article'), heading=document.createElement('h2'), list=document.createElement('ul');
+    heading.textContent=fmt.formatRange(date(week.week),date(week.through));
+    for(const item of week.items){
+      const li=document.createElement('li'), stamp=document.createElement('small'), text=document.createElement('p');
+      stamp.textContent=fmt.format(date(item.date))+(item.version?' · v'+item.version:'');text.textContent=item[lang];
+      li.append(stamp,text);list.append(li);
+    }
+    article.append(heading,list);return article;
+  });
+  document.querySelector('#weeks').replaceChildren(...entries);
+}
+select.onchange=()=>{const url=new URL(location.href);url.searchParams.set('lang',select.value);history.replaceState(null,'',url);render();};
+render();
+try {
+  const response=await fetch(new URL('weeks.json',archive),{credentials:'omit',referrerPolicy:'no-referrer',cache:'no-cache'});
+  if(response.ok){weeks=await response.json();render();}
+} catch { /* Keep the last release notes included in this build available offline. */ }
+</script>
+</html>
