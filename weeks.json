@@ -32,5 +32,52 @@
         "es": "Creamos La revolución de los rectángulos, un avance interactivo sobre el área bajo una curva. La gráfica y la estimación cambian juntas al ajustar la cantidad de rectángulos. La actividad se encuentra en el inicio y en la búsqueda en los tres idiomas del curso."
       }
     ]
+  },
+  {
+    "week": "2026-11-23",
+    "through": "2026-11-29",
+    "items": [
+      {
+        "date": "2026-11-29",
+        "version": 5,
+        "en": "The load-limit hint now walks through a value at the limit and one above it before asking for a prediction.",
+        "fr-CA": "L’indice sur la limite de charge compare maintenant une valeur égale à la limite et une valeur qui la dépasse avant de demander une prédiction.",
+        "es": "La pista sobre el límite de carga ahora compara un valor igual al límite con otro que lo supera antes de pedir una predicción."
+      },
+      {
+        "date": "2026-11-23",
+        "version": 4,
+        "en": "Added a private progress dashboard for the course.",
+        "fr-CA": "Ajout d’un tableau de bord privé pour suivre la progression dans le cours.",
+        "es": "Se añadió un panel privado para consultar el progreso en el curso."
+      },
+      {
+        "date": "2026-11-23",
+        "version": 3,
+        "en": "The rover delivery hint now explains how a left turn changes the heading and which coordinate changes on the way to the drop-off.",
+        "fr-CA": "L’indice de livraison du robot explique maintenant comment un virage à gauche change sa direction et quelle coordonnée varie en allant au point de dépôt.",
+        "es": "La pista de entrega del robot ahora explica cómo cambia el rumbo al girar a la izquierda y qué coordenada cambia al acercarse al punto de entrega."
+      }
+    ]
+  },
+  {
+    "week": "2026-11-16",
+    "through": "2026-11-22",
+    "items": [
+      {
+        "date": "2026-11-21",
+        "version": 2,
+        "en": "Added English, Québec French and Spanish lesson editions, catalog search and a rotating practice showcase.",
+        "fr-CA": "Ajout des leçons en anglais, en français québécois et en espagnol, de la recherche dans le catalogue et d’une sélection d’exercices qui change chaque jour.",
+        "es": "Se incorporaron lecciones en inglés, francés de Québec y español, un buscador del catálogo y una selección de prácticas que cambia cada día."
+      },
+      {
+        "date": "2026-11-21",
+        "version": 1,
+        "en": "Launched the Python studio with foundation notebooks and activities in gaming, robotics and math.",
+        "fr-CA": "Lancement du studio Python avec des carnets sur les bases de Python et des activités de jeux vidéo, de robotique et de mathématiques.",
+        "es": "Se lanzó el estudio de Python con cuadernos de fundamentos y actividades de videojuegos, robótica y matemáticas."
+      }
+    ]
   }
 ]
