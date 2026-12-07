@@ -5,6 +5,13 @@
     "items": [
       {
         "date": "2026-12-05",
+        "version": 10,
+        "en": "Chemistry Lab opened with five Python missions. Identify elements, read formulas, count batches, balance a water equation with molecule trays and test whether each element is conserved.",
+        "fr-CA": "Le labo de chimie ouvre avec cinq missions Python. Identifie des éléments, lis des formules, compte des molécules par lots, équilibre l’équation de formation de l’eau sur des plateaux et vérifie la conservation de chaque élément.",
+        "es": "El laboratorio de química abre con cinco misiones de Python. Identifica elementos, lee fórmulas, cuenta moléculas por lotes, equilibra la ecuación de formación del agua con bandejas y comprueba la conservación de cada elemento."
+      },
+      {
+        "date": "2026-12-05",
         "version": 9,
         "en": "Discover now rotates through new activities and personal unlocks. Choose from 12 pixel-art themes, and look for the Pixelpath icon when you add the course to an iPhone Home Screen. Function Fever adds two Python notebooks that unlock dance steps. In Neon Relay, an optional arcade preview, guide a courier through three districts with Python. Neon Relay and The Rectangle Revolution are both searchable. We retested the original 32 missions across all three course languages.",
         "fr-CA": "Le carrousel Découvrir présente les nouveautés et ce que tu viens de débloquer. Tu peux choisir parmi 12 thèmes en pixel art et retrouver l’icône Pixelpath sur l’écran d’accueil de ton iPhone. La fièvre des fonctions ajoute deux carnets Python qui débloquent des pas de danse. Dans Relais néon, un aperçu d’arcade facultatif, tu guides un coursier dans trois quartiers avec Python. Tu peux retrouver Relais néon et La révolution des rectangles dans la recherche. Nous avons revérifié les 32 missions d’origine dans les trois langues du cours.",
