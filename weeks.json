@@ -1,5 +1,81 @@
 [
   {
+    "week": "2026-12-07",
+    "through": "2026-12-13",
+    "items": [
+      {
+        "date": "2026-12-11",
+        "version": 20,
+        "en": "Discover keeps the dancer moving when you select its card. You can pause the illustration separately, and reduced motion shows a still image.",
+        "fr-CA": "Dans Découvrir, le personnage continue de danser quand on sélectionne sa carte. On peut suspendre l’illustration séparément. Le réglage de réduction des animations affiche une image fixe.",
+        "es": "En Descubrir, el personaje sigue bailando al seleccionar su tarjeta. La ilustración tiene su propia pausa y el ajuste de movimiento reducido muestra una imagen fija."
+      },
+      {
+        "date": "2026-12-11",
+        "version": 19,
+        "en": "Discover and the four project labs gained animated pixel art with ten variations per illustration.",
+        "fr-CA": "Découvrir et les quatre labos de projets proposent des illustrations animées en pixels, avec dix variantes par illustration.",
+        "es": "Descubrir y los cuatro laboratorios de proyectos incorporaron ilustraciones animadas de píxeles con diez variantes por escena."
+      },
+      {
+        "date": "2026-12-11",
+        "version": 18,
+        "en": "Snow Studio joined Discover. Stronger blizzards and new artwork illustrate the snow experiment and the heel dig dance step.",
+        "fr-CA": "Le studio de neige a fait son entrée dans Découvrir. Les tempêtes sont plus intenses et de nouvelles illustrations présentent l’expérience de neige et le pas de danse sur le talon.",
+        "es": "El Estudio de nieve llegó a Descubrir. Las ventiscas son más intensas y las nuevas ilustraciones muestran el experimento con nieve y el paso de baile con el talón."
+      },
+      {
+        "date": "2026-12-11",
+        "version": 17,
+        "en": "Navigation spacing now keeps the full labels readable at laptop widths, including in French and Spanish.",
+        "fr-CA": "Sur un portable, l’espacement du menu permet de lire les libellés au complet, y compris en français et en espagnol.",
+        "es": "El espaciado del menú permite leer las etiquetas completas en pantallas de portátil, también en francés y español."
+      },
+      {
+        "date": "2026-12-11",
+        "version": 16,
+        "en": "Snow Studio moved beside Notebook in the navigation. A pixel-art holiday cap sits on the Pixelpath logo.",
+        "fr-CA": "Le studio de neige se trouve maintenant à côté du carnet dans le menu. Une tuque des Fêtes en pixels coiffe le logo de Pixelpath.",
+        "es": "El Estudio de nieve pasó al menú junto al Cuaderno. El logotipo de Pixelpath lleva un gorro festivo de píxeles."
+      },
+      {
+        "date": "2026-12-11",
+        "version": 15,
+        "en": "The intensity slider and Python editor now work in both directions. Run an expression to change the snowfall, or move the slider to update the code.",
+        "fr-CA": "Le curseur d’intensité et l’éditeur Python sont synchronisés. Exécute une expression pour modifier la neige ou déplace le curseur pour mettre le code à jour.",
+        "es": "El control de intensidad y el editor de Python se sincronizan. Ejecuta una expresión para cambiar la nevada o mueve el control para actualizar el código."
+      },
+      {
+        "date": "2026-12-11",
+        "version": 14,
+        "en": "Snow Studio introduced a floating Python editor for full-screen snowfall. Change a flake’s size, speed, colour or path and watch the result.",
+        "fr-CA": "Le studio de neige offre un éditeur Python flottant pour programmer la neige à l’écran. Change la taille, la vitesse, la couleur ou la trajectoire des flocons et observe le résultat.",
+        "es": "El Estudio de nieve incorpora un editor flotante de Python para programar una nevada a pantalla completa. Cambia el tamaño, la velocidad, el color o la trayectoria de los copos y observa el resultado."
+      },
+      {
+        "date": "2026-12-11",
+        "version": 13,
+        "en": "The Last Lantern added a beginner Game worlds mission. Predict which lanterns a stepped Python range will light, then repair the missing final light. The studio also gained seasonal scenery.",
+        "fr-CA": "La dernière lanterne ajoute une mission pour débuter dans les mondes de jeux. Prédis quelles lanternes s’allumeront selon le pas d’un range en Python, puis corrige le code pour allumer la dernière. Le studio a aussi reçu un décor des Fêtes.",
+        "es": "El último farol añade una misión inicial a los mundos de juegos. Predice qué faroles encenderá un range de Python con un paso dado y corrige el código para encender el último. El estudio también presenta decorados festivos."
+      },
+      {
+        "date": "2026-12-11",
+        "version": 12,
+        "en": "Discover now opens on the newest playable release before rotating through its other cards.",
+        "fr-CA": "Découvrir présente d’abord la plus récente activité publiée, puis fait défiler les autres cartes.",
+        "es": "Descubrir muestra primero la actividad publicada más reciente y después alterna las demás tarjetas."
+      },
+      {
+        "date": "2026-12-07",
+        "version": 11,
+        "en": "Sort the sample capsules joined Chemistry Lab. Inspect three molecule trays and use Python to tell a pure substance from a mixture.",
+        "fr-CA": "Trie les capsules d’échantillons s’ajoute au labo de chimie. Observe trois plateaux de molécules et utilise Python pour distinguer un corps pur d’un mélange.",
+        "es": "Clasifica las cápsulas de muestra se incorpora al laboratorio de química. Observa tres bandejas de moléculas y usa Python para distinguir una sustancia pura de una mezcla."
+      }
+    ]
+  },
+  {
     "week": "2026-11-30",
     "through": "2026-12-06",
     "items": [
